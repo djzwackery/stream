@@ -74,7 +74,7 @@ const spin: Record<AlertType, number> = {
 };
 
 function variantFor(type: AlertType): string | undefined {
-  const list = VARIANTS[type] ?? [];
+  const list = (VARIANTS[type] ?? []).filter((v) => !v.pinnedOnly);
   const pinned = PIN[type];
   if (pinned && pinned !== "cycle") {
     return pinned;

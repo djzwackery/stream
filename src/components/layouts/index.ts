@@ -4,6 +4,7 @@
 import { Frame } from "./Frame.js";
 import { GlitchName } from "./GlitchName.js";
 import { Ledger } from "./Ledger.js";
+import { Lights } from "./Lights.js";
 import { Meter } from "./Meter.js";
 import { PowerUp } from "./PowerUp.js";
 import { Reel } from "./Reel.js";
@@ -26,4 +27,5 @@ export const LAYOUTS: Record<string, (props: LayoutProps) => HTMLElement> = {
   frame: Frame,
   reel: Reel,
   powerup: PowerUp,
+  lights: Lights,
 };

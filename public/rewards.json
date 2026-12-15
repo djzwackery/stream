@@ -38,5 +38,12 @@
     "variant": "sidecar",
     "headline": "Streeeeeeeeeetch",
     "tone": "--acid"
+  },
+  "Santa Time": {
+    "media": "media/santa-time.gif",
+    "tier": "big",
+    "variant": "lights",
+    "headline": "Ho ho ho",
+    "tone": "--magenta"
   }
 }

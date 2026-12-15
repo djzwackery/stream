@@ -158,7 +158,8 @@ gifted subs and party size included, and its events carry a profile picture, unl
   render empty in the browser source. Until the file exists, the overlay shows a striped
   placeholder naming the reward.
 - `variant`: `sidecar` (square GIF beside the name), `frame` (16:9 GIF, reward sticker in the
-  corner), `reel` (thin bar for cheap, spammy rewards)
+  corner), `reel` (thin bar for cheap, spammy rewards), `lights` (sidecar ringed by flashing
+  Christmas lights; only used when a reward names it, never picked at random)
 - `tier`: `small` / `big` / `huge`
 - `tone`: `--magenta` `--acid` `--cyan` `--sun`, group rewards into families rather than giving
   every one its own colour

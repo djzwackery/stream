@@ -47,5 +47,6 @@ export const VARIANTS: Record<AlertType, AlertVariantDefinition[]> = {
     { id: "sidecar", layout: "sidecar", motion: "slide" },
     { id: "frame", layout: "frame", motion: "slide" },
     { id: "reel", layout: "reel", motion: "slide" },
+    { id: "lights", layout: "lights", motion: "slide", pinnedOnly: true },
   ],
 };

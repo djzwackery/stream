@@ -473,6 +473,11 @@ interface AlertVariantDefinition {
    * Whether the top/bottom accent bands strobe on entry.
    */
   strobe?: boolean;
+  /**
+   * Whether this variant is only used when named explicitly (a reward's
+   * `variant`, a payload, a `?type=` pin), never picked by rotation.
+   */
+  pinnedOnly?: boolean;
 }
 
 /**

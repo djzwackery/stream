@@ -186,8 +186,8 @@ to a single layout function and a size multiplier, then builds and appends it:
   container and call `onDone`) instead of a `phase` state machine, since there's only ever one
   event live at a time and nothing else needs to observe the phase mid-flight.
 
-The eleven layout functions (`Sticker`, `Strip`, `GlitchName`, `Ledger`, `Meter`, `Squad`, `Slab`,
-`Sidecar`, `Frame`, `Reel`, `PowerUp`, all under `src/components/layouts/`) take the same
+The twelve layout functions (`Sticker`, `Strip`, `GlitchName`, `Ledger`, `Meter`, `Squad`, `Slab`,
+`Sidecar`, `Frame`, `Reel`, `PowerUp`, `Lights`, all under `src/components/layouts/`) take the same
 `LayoutProps` shape and share a handful of style helpers (`label`, `display`, `panel`, in
 [`style-helpers.ts`](src/components/style-helpers.ts)) and sub-components (`Avatar`, `GoalBar`,
 `Scanlines`, `MediaBox`). `Sidecar`/`Frame`/`Reel`, plus `MediaBox`, are what render a reward's GIF
